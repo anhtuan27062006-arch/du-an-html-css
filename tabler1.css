@@ -1,0 +1,881 @@
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #292728;
+    color: #ffffff;
+    padding: 40px;
+}
+/* OUR WORKS SECTION */
+.our-works {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 12px;
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 20px;
+}
+/* HEADER */
+.works-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 12px;
+    background: #1b1b1b;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+.works-header h2 {
+    font-size: 18px;
+    font-weight: bold;
+}
+.all-works {
+    color: #d58b70;
+    font-size: 11px;
+    text-decoration: none;
+}
+/* PROJECT LIST */
+.works-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/* PROJECT CARD */
+.work-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    padding: 8px;
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+/* LEFT CONTENT */
+.work-info {
+    padding: 20px;
+    background: #1d1d1d;
+    border: 1px solid #292929;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.project-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+.project-icon {
+    width: 26px;
+    height: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d58b70;
+    background: #292321;
+    border-radius: 6px;
+}
+.project-title h3 {
+    font-size: 12px;
+    font-weight: 600;
+}
+.project-title a {
+    margin-left: auto;
+    color: #aaa;
+    font-size: 9px;
+    text-decoration: none;
+}
+.category,
+.time {
+    color: #aaa;
+    font-size: 10px;
+    margin-bottom: 12px;
+}
+.description {
+    color: #bbb;
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+/* CENTER IMAGE */
+.work-image {
+    background: #1d1d1d;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.work-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    display: block;
+    object-fit: cover;
+}
+/* RIGHT CONTENT */
+.work-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+/* TECHNOLOGIES */
+.technologies {
+    flex: 1;
+    padding: 18px;
+    background: #1d1d1d;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+.technologies h4,
+.team h4 {
+    font-size: 9px;
+    color: #ccc;
+    margin-bottom: 12px;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.tags span {
+    padding: 5px 8px;
+    background: #292929;
+    color: #ccc;
+    border-radius: 4px;
+    font-size: 8px;
+}
+/* TEAM MEMBERS */
+.team {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #1d1d1d;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+.team h4 {
+    margin-bottom: 0;
+}
+.avatars {
+    display: flex;
+}
+.avatars span {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: -3px;
+    border: 2px solid #393331;
+    border-radius: 50%;
+    background: #d9c4bb;
+    font-size: 12px;
+}
+/* BOOK BUTTON */
+.book-btn {
+    width: 100%;
+    padding: 11px;
+    background: #d58b70;
+    color: #171313;
+    border: none;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.book-btn:hover {
+    background: #e5a087;
+}
+/* RESET CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background: #292728;
+    color: #ffffff;
+    padding: 40px;
+}
+/* OUR WORKS SECTION */
+.our-works {
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 12px;
+    background: #101010;
+    border: 1px solid #292929;
+    border-radius: 20px;
+}
+/* HEADER */
+.works-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 12px;
+    background: #1b1b1b;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+.works-header h2 {
+    font-size: 18px;
+    font-weight: bold;
+}
+.all-works {
+    color: #d58b70;
+    font-size: 11px;
+    text-decoration: none;
+}
+/* PROJECT LIST */
+.works-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+/* PROJECT CARD */
+.work-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    padding: 8px;
+    background: #151515;
+    border: 1px solid #292929;
+    border-radius: 10px;
+}
+/* LEFT CONTENT */
+.work-info {
+    padding: 20px;
+    background: #1d1d1d;
+    border: 1px solid #292929;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.project-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+.project-icon {
+    width: 26px;
+    height: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #d58b70;
+    background: #292321;
+    border-radius: 6px;
+}
+.project-title h3 {
+    font-size: 12px;
+    font-weight: 600;
+}
+.project-title a {
+    margin-left: auto;
+    color: #aaa;
+    font-size: 9px;
+    text-decoration: none;
+}
+.category,
+.time {
+    color: #aaa;
+    font-size: 10px;
+    margin-bottom: 12px;
+}
+.description {
+    color: #bbb;
+    font-size: 10px;
+    line-height: 1.6;
+    margin-top: 8px;
+}
+/* CENTER IMAGE */
+.work-image {
+    background: #1d1d1d;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.work-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 190px;
+    display: block;
+    object-fit: cover;
+}
+/* RIGHT CONTENT */
+.work-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+/* TECHNOLOGIES */
+.technologies {
+    flex: 1;
+    padding: 18px;
+    background: #1d1d1d;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+.technologies h4,
+.team h4 {
+    font-size: 9px;
+    color: #ccc;
+    margin-bottom: 12px;
+}
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+.tags span {
+    padding: 5px 8px;
+    background: #292929;
+    color: #ccc;
+    border-radius: 4px;
+    font-size: 8px;
+}
+/* TEAM MEMBERS */
+.team {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #1d1d1d;
+    border: 1px solid #292929;
+    border-radius: 8px;
+}
+.team h4 {
+    margin-bottom: 0;
+}
+.avatars {
+    display: flex;
+}
+.avatars span {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: -3px;
+    border: 2px solid #393331;
+    border-radius: 50%;
+    background: #d9c4bb;
+    font-size: 12px;
+}
+/* BOOK BUTTON */
+.book-btn {
+    width: 100%;
+    padding: 11px;
+    background: #d58b70;
+    color: #171313;
+    border: none;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.book-btn:hover {
+    background: #e5a087;
+}
+/* =================================
+   TABLET RESPONSIVE
+   ================================= */
+
+@media screen and (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .our-works {
+        width: 100%;
+        margin: 40px auto;
+        padding: 10px;
+    }
+
+    .works-header {
+        padding: 16px;
+    }
+
+    .work-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
+        padding: 6px;
+    }
+
+    .work-info {
+        padding: 12px;
+        min-width: 0;
+    }
+
+    .project-title {
+        gap: 5px;
+        margin-bottom: 18px;
+    }
+
+    .project-title h3 {
+        font-size: 10px;
+    }
+
+    .project-title a {
+        font-size: 8px;
+    }
+
+    .category,
+    .time {
+        font-size: 8px;
+        margin-bottom: 8px;
+    }
+
+    .description {
+        font-size: 8px;
+        line-height: 1.5;
+    }
+
+    .work-image {
+        min-width: 0;
+        min-height: 180px;
+    }
+
+    .work-image img {
+        min-height: 180px;
+    }
+
+    .work-details {
+        min-width: 0;
+        gap: 6px;
+    }
+
+    .technologies {
+        padding: 10px;
+    }
+
+    .technologies h4,
+    .team h4 {
+        font-size: 8px;
+    }
+
+    .tags {
+        gap: 4px;
+    }
+
+    .tags span {
+        font-size: 7px;
+        padding: 4px 5px;
+    }
+
+    .team {
+        padding: 8px;
+    }
+
+    .avatars span {
+        width: 20px;
+        height: 20px;
+        font-size: 9px;
+    }
+
+    .book-btn {
+        padding: 9px;
+        font-size: 8px;
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+   ================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .our-works {
+        width: 100%;
+        margin: 15px auto;
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    /* HEADER */
+
+    .works-header {
+        padding: 14px;
+        margin-bottom: 10px;
+    }
+
+    .works-header h2 {
+        font-size: 15px;
+    }
+
+    .all-works {
+        font-size: 8px;
+    }
+
+    /* PROJECT CARD */
+
+    .work-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 8px;
+        margin-bottom: 8px;
+    }
+
+    /* IMAGE ĐƯA LÊN TRÊN */
+
+    .work-image {
+        order: -1;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        border-radius: 7px;
+    }
+
+    .work-image img {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+    }
+
+    /* PROJECT INFORMATION */
+
+    .work-info {
+        width: 100%;
+        padding: 10px;
+        background: transparent;
+        border: none;
+    }
+
+    .project-title {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 15px;
+    }
+
+    .project-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 10px;
+    }
+
+    .project-title h3 {
+        font-size: 10px;
+    }
+
+    .project-title a {
+        font-size: 8px;
+    }
+
+    .category,
+    .time {
+        font-size: 9px;
+        margin-bottom: 8px;
+    }
+
+    .description {
+        font-size: 9px;
+        line-height: 1.5;
+        margin-top: 8px;
+    }
+
+    /* ẨN TECHNOLOGIES VÀ TEAM MEMBERS */
+
+    .work-details {
+        display: none;
+    }
+
+}
+
+
+/* =================================
+   SMALL MOBILE
+   ================================= */
+
+@media screen and (max-width: 360px) {
+
+    body {
+        padding: 6px;
+    }
+
+    .our-works {
+        padding: 6px;
+    }
+
+    .works-header h2 {
+        font-size: 13px;
+    }
+
+    .project-title h3 {
+        font-size: 9px;
+    }
+
+    .project-title a {
+        font-size: 7px;
+    }
+
+    .description {
+        font-size: 8px;
+    }
+
+}
+
+/* =================================
+   TABLET RESPONSIVE
+   ================================= */
+
+@media screen and (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .our-works {
+        width: 100%;
+        margin: 40px auto;
+        padding: 10px;
+    }
+
+    .works-header {
+        padding: 16px;
+    }
+
+    .work-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px;
+        padding: 6px;
+    }
+
+    .work-info {
+        padding: 12px;
+        min-width: 0;
+    }
+
+    .project-title {
+        gap: 5px;
+        margin-bottom: 18px;
+    }
+
+    .project-title h3 {
+        font-size: 10px;
+    }
+
+    .project-title a {
+        font-size: 8px;
+    }
+
+    .category,
+    .time {
+        font-size: 8px;
+        margin-bottom: 8px;
+    }
+
+    .description {
+        font-size: 8px;
+        line-height: 1.5;
+    }
+
+    .work-image {
+        min-width: 0;
+        min-height: 180px;
+    }
+
+    .work-image img {
+        min-height: 180px;
+    }
+
+    .work-details {
+        min-width: 0;
+        gap: 6px;
+    }
+
+    .technologies {
+        padding: 10px;
+    }
+
+    .technologies h4,
+    .team h4 {
+        font-size: 8px;
+    }
+
+    .tags {
+        gap: 4px;
+    }
+
+    .tags span {
+        font-size: 7px;
+        padding: 4px 5px;
+    }
+
+    .team {
+        padding: 8px;
+    }
+
+    .avatars span {
+        width: 20px;
+        height: 20px;
+        font-size: 9px;
+    }
+
+    .book-btn {
+        padding: 9px;
+        font-size: 8px;
+    }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVE
+   ================================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .our-works {
+        width: 100%;
+        margin: 15px auto;
+        padding: 8px;
+        border-radius: 12px;
+    }
+
+    /* HEADER */
+
+    .works-header {
+        padding: 14px;
+        margin-bottom: 10px;
+    }
+
+    .works-header h2 {
+        font-size: 15px;
+    }
+
+    .all-works {
+        font-size: 8px;
+    }
+
+    /* PROJECT CARD */
+
+    .work-card {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding: 8px;
+        margin-bottom: 8px;
+    }
+
+    /* IMAGE ĐƯA LÊN TRÊN */
+
+    .work-image {
+        order: -1;
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 9;
+        border-radius: 7px;
+    }
+
+    .work-image img {
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        object-fit: cover;
+    }
+
+    /* PROJECT INFORMATION */
+
+    .work-info {
+        width: 100%;
+        padding: 10px;
+        background: transparent;
+        border: none;
+    }
+
+    .project-title {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        margin-bottom: 15px;
+    }
+
+    .project-icon {
+        width: 20px;
+        height: 20px;
+        font-size: 10px;
+    }
+
+    .project-title h3 {
+        font-size: 10px;
+    }
+
+    .project-title a {
+        font-size: 8px;
+    }
+
+    .category,
+    .time {
+        font-size: 9px;
+        margin-bottom: 8px;
+    }
+
+    .description {
+        font-size: 9px;
+        line-height: 1.5;
+        margin-top: 8px;
+    }
+
+    /* ẨN TECHNOLOGIES VÀ TEAM MEMBERS */
+
+    .work-details {
+        display: none;
+    }
+
+}
+
+
+/* =================================
+   SMALL MOBILE
+   ================================= */
+
+@media screen and (max-width: 360px) {
+
+    body {
+        padding: 6px;
+    }
+
+    .our-works {
+        padding: 6px;
+    }
+
+    .works-header h2 {
+        font-size: 13px;
+    }
+
+    .project-title h3 {
+        font-size: 9px;
+    }
+
+    .project-title a {
+        font-size: 7px;
+    }
+
+    .description {
+        font-size: 8px;
+    }
+
+}
