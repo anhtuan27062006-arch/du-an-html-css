@@ -4,113 +4,221 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Our Works - NexGen</title>
-    <link rel="stylesheet" href="tabler1.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <section class="our-works">
+
+<body class="bg-[#191a20] text-white font-sans p-3 sm:p-6">
+
+    <section class="max-w-[1200px] mx-auto my-8 sm:my-12 lg:my-16 bg-[#111218] rounded-xl p-4 sm:p-6 lg:p-8">
+
         <!-- HEADER -->
-        <div class="works-header">
-            <h2>OUR WORKS</h2>
-            <a href="#" class="all-works">↗ ALL WORKS</a>
+        <div class="flex justify-between items-center border-b border-[#252630] pb-5 mb-6">
+
+            <h2 class="text-xl sm:text-2xl font-bold">
+                OUR WORKS
+            </h2>
+
+            <a href="#" class="text-[9px] sm:text-xs tracking-wider text-gray-300">
+                ↗ ALL WORKS
+            </a>
+
         </div>
+
         <!-- PROJECT 1 -->
-        <div class="works-container">
-            <div class="work-card">
+        <div class="flex flex-col gap-5 lg:gap-6">
+
+            <div class="flex flex-col lg:grid lg:grid-cols-3 gap-4 lg:gap-3 bg-[#171820] rounded-lg p-3 sm:p-4">
+
                 <!-- LEFT CONTENT -->
-                <div class="work-info">
-                    <div class="project-title">
-                        <span class="project-icon">✦</span>
-                        <h3>ZENITH FITNESS APP</h3>
-                        <a href="#">↗ DETAILS</a>
+                <div class="order-2 lg:order-1 flex flex-col justify-center gap-4">
+
+                    <div class="flex items-center flex-wrap gap-2">
+
+                        <span class="text-pink-300 text-lg">✦</span>
+
+                        <h3 class="text-xs sm:text-sm font-bold">
+                            ZENITH FITNESS APP
+                        </h3>
+
+                        <a href="#" class="text-[9px] text-gray-400 ml-1">
+                            ↗ DETAILS
+                        </a>
+
                     </div>
-                    <p class="category">
+
+                    <p class="text-[10px] text-gray-400">
                         Category - Mobile App Development
                     </p>
-                    <p class="time">
+
+                    <p class="text-[10px] text-gray-400">
                         Time Taken - 6 months
                     </p>
-                    <p class="description">
+
+                    <p class="text-[10px] sm:text-xs text-gray-300 leading-relaxed">
                         An all-in-one health and wellness app that offers
                         personalized fitness plans, nutrition guidance,
                         and virtual workout classes.
                     </p>
+
                 </div>
+
                 <!-- CENTER IMAGE -->
-                <div class="work-image">
-                    <img src="images/zenith-preview.png" alt="Zenith Fitness App">
+                <div class="order-1 lg:order-2">
+
+                    <img
+                        src="images/zenith-preview.png"
+                        alt="Zenith Fitness App"
+                        class="w-full h-[180px] sm:h-[240px] lg:h-full lg:min-h-[190px] object-cover rounded-lg"
+                    >
+
                 </div>
+
                 <!-- RIGHT CONTENT -->
-                <div class="work-details">
-                    <div class="technologies">
-                        <h4>TECHNOLOGIES USED</h4>
-                        <div class="tags">
+                <div class="order-3 flex flex-col justify-between gap-5 lg:p-3">
+
+                    <div>
+
+                        <h4 class="text-[10px] font-bold mb-3">
+                            TECHNOLOGIES USED
+                        </h4>
+
+                        <div class="flex flex-wrap gap-2 text-[9px] text-gray-300">
+
                             <span>React Native</span>
                             <span>Firebase</span>
                             <span>Redux</span>
                             <span>REST API</span>
                             <span>MongoDB</span>
+
                         </div>
+
                     </div>
-                    <div class="team">
-                        <h4>TEAM MEMBERS</h4>
-                        <div class="avatars">
+
+                    <div>
+
+                        <h4 class="text-[10px] font-bold mb-3">
+                            TEAM MEMBERS
+                        </h4>
+
+                        <div class="flex gap-2 text-sm">
+
                             <span>👨🏻</span>
                             <span>👩🏻</span>
                             <span>👨🏻</span>
                             <span>👩🏻</span>
                             <span>👨🏻</span>
+
                         </div>
+
                     </div>
-                    <button class="book-btn">BOOK A CALL</button>
+
+                    <button class="w-full bg-[#e9a99e] text-[#242126] rounded-md py-2 text-[9px] font-medium hover:bg-[#f3c1b8] transition">
+                        BOOK A CALL
+                    </button>
+
                 </div>
+
             </div>
+
             <!-- PROJECT 2 -->
-            <div class="work-card">
-                <div class="work-info">
-                    <div class="project-title">
-                        <span class="project-icon">♟</span>
-                        <h3>A-AURA ECOMMERCE</h3>
-                        <a href="#">↗ DETAILS</a>
+            <div class="flex flex-col lg:grid lg:grid-cols-3 gap-4 lg:gap-3 bg-[#171820] rounded-lg p-3 sm:p-4">
+
+                <!-- LEFT CONTENT -->
+                <div class="order-2 lg:order-1 flex flex-col justify-center gap-4">
+
+                    <div class="flex items-center flex-wrap gap-2">
+
+                        <span class="text-pink-300 text-lg">♟</span>
+
+                        <h3 class="text-xs sm:text-sm font-bold">
+                            A-AURA ECOMMERCE
+                        </h3>
+
+                        <a href="#" class="text-[9px] text-gray-400 ml-1">
+                            ↗ DETAILS
+                        </a>
+
                     </div>
-                    <p class="category">
+
+                    <p class="text-[10px] text-gray-400">
                         Category - Web Design & Development
                     </p>
-                    <p class="time">
+
+                    <p class="text-[10px] text-gray-400">
                         Time Taken - 3 months
                     </p>
-                    <p class="description">
+
+                    <p class="text-[10px] sm:text-xs text-gray-300 leading-relaxed">
                         A complete overhaul of a corporate website to
                         enhance its brand identity and user experience.
                     </p>
+
                 </div>
-                <div class="work-image">
-                    <img src="images/aaura-preview.png" alt="A-Aura Ecommerce">
+
+                <!-- CENTER IMAGE -->
+                <div class="order-1 lg:order-2">
+
+                    <img
+                        src="images/aaura-preview.png"
+                        alt="A-Aura Ecommerce"
+                        class="w-full h-[180px] sm:h-[240px] lg:h-full lg:min-h-[190px] object-cover rounded-lg"
+                    >
+
                 </div>
-                <div class="work-details">
-                    <div class="technologies">
-                        <h4>TECHNOLOGIES USED</h4>
-                        <div class="tags">
+
+                <!-- RIGHT CONTENT -->
+                <div class="order-3 flex flex-col justify-between gap-5 lg:p-3">
+
+                    <div>
+
+                        <h4 class="text-[10px] font-bold mb-3">
+                            TECHNOLOGIES USED
+                        </h4>
+
+                        <div class="flex flex-wrap gap-2 text-[9px] text-gray-300">
+
                             <span>WordPress</span>
                             <span>PHP</span>
                             <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
+
                         </div>
+
                     </div>
-                    <div class="team">
-                        <h4>TEAM MEMBERS</h4>
-                        <div class="avatars">
+
+                    <div>
+
+                        <h4 class="text-[10px] font-bold mb-3">
+                            TEAM MEMBERS
+                        </h4>
+
+                        <div class="flex gap-2 text-sm">
+
                             <span>👨🏻</span>
                             <span>👩🏻</span>
                             <span>👨🏻</span>
                             <span>👩🏻</span>
                             <span>👨🏻</span>
+
                         </div>
+
                     </div>
-                    <button class="book-btn">BOOK A CALL</button>
+
+                    <button class="w-full bg-[#e9a99e] text-[#242126] rounded-md py-2 text-[9px] font-medium hover:bg-[#f3c1b8] transition">
+                        BOOK A CALL
+                    </button>
+
                 </div>
+
             </div>
+
         </div>
+
     </section>
+
 </body>
 </html>
+Đã
